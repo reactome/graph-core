@@ -16,7 +16,6 @@ public class Taxon extends DatabaseObject {
     @ReactomeProperty(addedField = true)
     private String taxId;
 
-    @Deprecated
     @Relationship(type = "crossReference")
     private List<DatabaseIdentifier> crossReference;
 
@@ -41,12 +40,10 @@ public class Taxon extends DatabaseObject {
         this.taxId = taxId;
     }
 
-    @Deprecated
     public List<DatabaseIdentifier> getCrossReference() {
         return crossReference;
     }
 
-    @Deprecated
     public void setCrossReference(List<DatabaseIdentifier> crossReference) {
         this.crossReference = crossReference;
     }

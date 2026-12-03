@@ -33,7 +33,6 @@ public class Person extends DatabaseObject {
     @Relationship(type = "affiliation")
     private List<Affiliation> affiliation;
 
-    @Deprecated
     @Relationship(type = "crossReference")
     private List<DatabaseIdentifier> crossReference;
 
@@ -103,12 +102,10 @@ public class Person extends DatabaseObject {
         this.affiliation = affiliation;
     }
 
-    @Deprecated
     public List<DatabaseIdentifier> getCrossReference() {
         return crossReference;
     }
 
-    @Deprecated
     public void setCrossReference(List<DatabaseIdentifier> crossReference) {
         this.crossReference = crossReference;
     }
